@@ -1,77 +1,77 @@
 {
   "source": "https://nea.org.np/en",
-  "scraped_at": "2026-12-21T14:48:59.077836+00:00",
+  "scraped_at": "2026-12-22T13:48:02.083165+00:00",
   "metrics": {
-    "nea_mwh": 6862.0,
-    "nea_subsidiary_mwh": 6796.0,
-    "ipp_mwh": 25415.0,
-    "import_mwh": 3910.0,
-    "export_mwh": 234.0,
-    "interruption_mwh": 848.0,
-    "total_energy_demand_mwh": 43831.0,
-    "national_energy_demand_mwh": 43597.0,
-    "total_peak_demand_mw": 2461.0,
-    "national_peak_demand_mw": 2461.0
+    "nea_mwh": 6310.0,
+    "nea_subsidiary_mwh": 6580.0,
+    "ipp_mwh": 25213.0,
+    "import_mwh": 5672.0,
+    "export_mwh": 14.0,
+    "interruption_mwh": 975.0,
+    "total_energy_demand_mwh": 44749.0,
+    "national_energy_demand_mwh": 44735.0,
+    "total_peak_demand_mw": 2490.0,
+    "national_peak_demand_mw": 2490.0
   },
   "items": [
     {
       "label": "NEA",
-      "display": "6,862 MWh",
-      "value": 6862.0,
+      "display": "6,310 MWh",
+      "value": 6310.0,
       "unit": "MWh"
     },
     {
       "label": "NEA Subsidiary Companies",
-      "display": "6,796 MWh",
-      "value": 6796.0,
+      "display": "6,580 MWh",
+      "value": 6580.0,
       "unit": "MWh"
     },
     {
       "label": "IPP",
-      "display": "25,415 MWh",
-      "value": 25415.0,
+      "display": "25,213 MWh",
+      "value": 25213.0,
       "unit": "MWh"
     },
     {
       "label": "Import",
-      "display": "3,910 MWh",
-      "value": 3910.0,
+      "display": "5,672 MWh",
+      "value": 5672.0,
       "unit": "MWh"
     },
     {
       "label": "Export",
-      "display": "234 MWh",
-      "value": 234.0,
+      "display": "14 MWh",
+      "value": 14.0,
       "unit": "MWh"
     },
     {
       "label": "Interruption",
-      "display": "848 MWh",
-      "value": 848.0,
+      "display": "975 MWh",
+      "value": 975.0,
       "unit": "MWh"
     },
     {
       "label": "Total Energy Demand",
-      "display": "43,831 MWh",
-      "value": 43831.0,
+      "display": "44,749 MWh",
+      "value": 44749.0,
       "unit": "MWh"
     },
     {
       "label": "National Energy Demand",
-      "display": "43,597 MWh",
-      "value": 43597.0,
+      "display": "44,735 MWh",
+      "value": 44735.0,
       "unit": "MWh"
     },
     {
       "label": "Total Peak Demand",
-      "display": "2,461 MW",
-      "value": 2461.0,
+      "display": "2,490 MW",
+      "value": 2490.0,
       "unit": "MW"
     },
     {
       "label": "National Peak Demand",
-      "display": "2,461 MW",
-      "value": 2461.0,
+      "display": "2,490 MW",
+      "value": 2490.0,
       "unit": "MW"
     }
   ]
